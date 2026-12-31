@@ -11,7 +11,7 @@ The queries are the easy part. Anyone can copy `Email | take 10` out of a cheat 
 ## Layout
 
 ```
-kc7-kql-queries/
+kc7-investigations/
 ├── README.md
 ├── docs/
 │   ├── README.md
