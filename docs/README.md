@@ -8,8 +8,8 @@ Two files. One tells you what a technique mapping is worth, the other tells you 
 
 | File | Use it when |
 |---|---|
-| [mitre-attack-index.md](mitre%20attack%20index.md) | You are writing a report and need to justify a technique ID, or you are planning detection coverage and want to know what you can actually evidence |
-| [sentinel-table-reference.md](sentinel%20table%20reference.md) | You are translating a KC7 query into Sentinel or Defender advanced hunting, or a production query returned zero rows and you suspect the schema rather than the attacker |
+| [mitre-attack-index.md](mitre-attack-index.md) | You are writing a report and need to justify a technique ID, or you are planning detection coverage and want to know what you can actually evidence |
+| [sentinel-table-reference.md](sentinel-table-reference.md) | You are translating a KC7 query into Sentinel or Defender advanced hunting, or a production query returned zero rows and you suspect the schema rather than the attacker |
 
 ---
 
